@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Bark - Natural Wellness for Your Whole Family</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">🌿 Free Shipping on All Orders Over $50</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Bloom & Bark</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#learn">Learn</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#story">Our Story</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Natural Wellness for Your Whole Family</h1>
+                    <p class="hero-subtitle">Premium CBD oils and supplements crafted with love for your furry, feathered, and scaled companions. Backed by science, trusted by veterinarians.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary btn-lg me-3" onclick="startQuiz()">Take the Quiz</button>
+                        <button class="btn btn-outline-secondary btn-lg">Shop Now</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Happy dog and cat together" class="img-fluid rounded-4 shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Quiz Section -->
+    <section id="quiz" class="quiz-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="quiz-container">
+                        <h2 class="text-center mb-5">Find the Perfect Product for Your Pet</h2>
+                        <div id="quiz-content">
+                            <!-- Quiz will be dynamically generated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredient Sourcing Section -->
+    <section id="learn" class="ingredients-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>From Our Organic Farms to Your Pet's Bowl</h2>
+                    <p class="lead">Every ingredient is carefully sourced from certified organic farms we personally visit and trust.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="ingredient-card">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Organic hemp farm" class="img-fluid rounded">
+                        <h4>Certified Organic Hemp</h4>
+                        <p>Grown in the pristine valleys of Colorado, our hemp is cultivated without pesticides or harmful chemicals.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="ingredient-card">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Coconut oil processing" class="img-fluid rounded">
+                        <h4>Cold-Pressed Coconut Oil</h4>
+                        <p>Pure, unrefined coconut oil that provides the perfect carrier for our premium CBD extracts.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="ingredient-card">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Herbal garden" class="img-fluid rounded">
+                        <h4>Natural Herbs & Botanicals</h4>
+                        <p>Chamomile, turmeric, and other healing herbs grown in our partner farms across the Pacific Northwest.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Veterinarian Advisory Board -->
+    <section class="vet-board py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>Trusted by Veterinary Professionals</h2>
+                    <p class="lead">Our products are developed with guidance from leading veterinarians and animal health experts.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="vet-card text-center">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Dr. Sarah Johnson" class="vet-photo rounded-circle mb-3">
+                        <h5>Dr. Sarah Johnson</h5>
+                        <p class="text-muted">DVM, Veterinary Behaviorist</p>
+                        <p>"I've seen remarkable improvements in my patients' anxiety and mobility with Bloom & Bark products."</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="vet-card text-center">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Dr. Michael Chen" class="vet-photo rounded-circle mb-3">
+                        <h5>Dr. Michael Chen</h5>
+                        <p class="text-muted">DVM, Holistic Medicine Specialist</p>
+                        <p>"The quality and purity of these products give me confidence in recommending them to pet parents."</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="vet-card text-center">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Dr. Emily Rodriguez" class="vet-photo rounded-circle mb-3">
+                        <h5>Dr. Emily Rodriguez</h5>
+                        <p class="text-muted">DVM, Integrative Medicine</p>
+                        <p>"Bloom & Bark's commitment to natural wellness aligns perfectly with my treatment philosophy."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>What Pet Parents Are Saying</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"My 12-year-old Golden Retriever was struggling with arthritis. After just two weeks of using Bloom & Bark's CBD oil, she's running around like a puppy again!"</p>
+                        <div class="testimonial-author">
+                            <strong>Jennifer M.</strong>
+                            <span>Golden Retriever Mom</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"My anxious rescue cat finally found peace with their calming treats. The quality is outstanding and the results speak for themselves."</p>
+                        <div class="testimonial-author">
+                            <strong>David L.</strong>
+                            <span>Cat Dad</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"As a veterinarian, I'm very particular about what I recommend. Bloom & Bark's transparency and quality make them my top choice for CBD products."</p>
+                        <div class="testimonial-author">
+                            <strong>Dr. Amanda K.</strong>
+                            <span>Veterinarian</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Range Section -->
+    <section id="products" class="products py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>Our Best-Selling Products</h2>
+                    <p class="lead">Premium quality, veterinarian-approved wellness solutions for every pet.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="CBD Oil for Dogs" class="img-fluid rounded">
+                        <div class="product-info">
+                            <h5>CBD Oil for Dogs</h5>
+                            <p class="product-description">Full-spectrum CBD oil to support joint health, reduce anxiety, and promote overall wellness.</p>
+                            <div class="product-price">$49.99</div>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Calming Treats" class="img-fluid rounded">
+                        <div class="product-info">
+                            <h5>Calming Treats</h5>
+                            <p class="product-description">Delicious treats infused with CBD and chamomile to help anxious pets feel more relaxed.</p>
+                            <div class="product-price">$24.99</div>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Joint Support Topical" class="img-fluid rounded">
+                        <div class="product-info">
+                            <h5>Joint Support Topical</h5>
+                            <p class="product-description">Targeted relief for sore joints and muscles with our cooling CBD-infused balm.</p>
+                            <div class="product-price">$34.99</div>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand">
+                        <div class="logo mb-3">
+                            <i class="fas fa-paw"></i>
+                            <span>Bloom & Bark</span>
+                        </div>
+                        <p>Natural wellness solutions for your beloved pets, backed by science and trusted by veterinarians.</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#learn">Learn</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#dosage">Dosage Guide</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6>Stay Connected</h6>
+                    <p>Get wellness tips and exclusive offers delivered to your inbox.</p>
+                    <div class="newsletter">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                    </div>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 Bloom & Bark. Developed by <a href="https://rivertheme.com/" target="_blank" rel="noopener noreferrer" class="copyright-link">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
